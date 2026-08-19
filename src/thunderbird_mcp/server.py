@@ -13,11 +13,11 @@ from __future__ import annotations
 
 from typing import Any
 
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 
 from thunderbird_mcp import accounts, db
 
-mcp = FastMCP("thunderbird")
+mcp = MCPServer("thunderbird")
 
 
 @mcp.tool()
